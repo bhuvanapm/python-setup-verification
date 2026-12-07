@@ -22,7 +22,7 @@ print("Hello, Python!")```
 
 ## Output
 
-Python setup verified successfully!
+Hello, Python!
 
 ## Result
 Python 3 was successfully installed and verified using Visual Studio Code.
